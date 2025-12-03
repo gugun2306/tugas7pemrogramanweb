@@ -27,6 +27,15 @@
     } else {
         $status = "TIDAK BEKERJA";
     }
+    if ($ipk >= 3.5) {
+        $predikat = "CUMLAUDE";
+    } elseif ($ipk >= 3.0) {
+        $predikat = "SANGAT MEMUASKAN";
+    } elseif ($ipk >= 2.5) {
+        $predikat = "MEMUASKAN";
+    } else {
+        $predikat = "KURANG";
+    }
 
     ?>
 
