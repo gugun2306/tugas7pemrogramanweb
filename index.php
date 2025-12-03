@@ -12,7 +12,7 @@
     $prodi = "S1 Teknik Informatika";
     $kelas = "D-2025";
     $ipk = 3.8;
-    $predikat = "CUMLAUDE";
+    $predikat = null;
     $beasiswa = true;
     $status = false;
     $kampus = "STMIK MARDIRA INDONESIA";
